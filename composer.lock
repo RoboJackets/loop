@@ -819,20 +819,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-05-28T13:39:48+00:00"
+            "time": "2026-05-28T13:39:48+00:00",
+            "published-time": "2026-05-28T13:40:30+00:00"
         },
         {
             "name": "directorytree/ldaprecord-laravel",
-            "version": "v4.0.5",
+            "version": "v4.0.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/DirectoryTree/LdapRecord-Laravel.git",
-                "reference": "e52ee08744327317cef17abcdb8a22bb079085da"
+                "reference": "edd39506707e0e6a82a9273e187b33cb5de3e91a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/DirectoryTree/LdapRecord-Laravel/zipball/e52ee08744327317cef17abcdb8a22bb079085da",
-                "reference": "e52ee08744327317cef17abcdb8a22bb079085da",
+                "url": "https://api.github.com/repos/DirectoryTree/LdapRecord-Laravel/zipball/edd39506707e0e6a82a9273e187b33cb5de3e91a",
+                "reference": "edd39506707e0e6a82a9273e187b33cb5de3e91a",
                 "shasum": ""
             },
             "require": {
@@ -878,7 +879,7 @@
             ],
             "support": {
                 "issues": "https://github.com/DirectoryTree/LdapRecord-Laravel/issues",
-                "source": "https://github.com/DirectoryTree/LdapRecord-Laravel/tree/v4.0.5"
+                "source": "https://github.com/DirectoryTree/LdapRecord-Laravel/tree/v4.0.6"
             },
             "funding": [
                 {
@@ -886,7 +887,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-08-10T14:24:38+00:00"
+            "time": "2026-11-16T17:39:27+00:00",
+            "published-time": "2026-11-16T17:41:03+00:00"
         },
         {
             "name": "doctrine/deprecations",
