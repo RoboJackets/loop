@@ -6012,16 +6012,16 @@
         },
         {
             "name": "quickbooks/v3-php-sdk",
-            "version": "v6.4.1",
+            "version": "v6.4.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/intuit/QuickBooks-V3-PHP-SDK.git",
-                "reference": "8bf471f08c39dffc4851f4d0714d43366a1ae857"
+                "reference": "e5cfc0a1a8bbd17cecaec5274124458c523e7796"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/intuit/QuickBooks-V3-PHP-SDK/zipball/8bf471f08c39dffc4851f4d0714d43366a1ae857",
-                "reference": "8bf471f08c39dffc4851f4d0714d43366a1ae857",
+                "url": "https://api.github.com/repos/intuit/QuickBooks-V3-PHP-SDK/zipball/e5cfc0a1a8bbd17cecaec5274124458c523e7796",
+                "reference": "e5cfc0a1a8bbd17cecaec5274124458c523e7796",
                 "shasum": ""
             },
             "require": {
@@ -6066,9 +6066,10 @@
             ],
             "support": {
                 "issues": "https://github.com/intuit/QuickBooks-V3-PHP-SDK/issues",
-                "source": "https://github.com/intuit/QuickBooks-V3-PHP-SDK/tree/v6.4.1"
+                "source": "https://github.com/intuit/QuickBooks-V3-PHP-SDK/tree/v6.4.2"
             },
-            "time": "2026-10-21T19:20:27+00:00"
+            "time": "2026-12-10T06:23:21+00:00",
+            "published-time": "2026-12-10T07:01:22+00:00"
         },
         {
             "name": "ralouphie/getallheaders",
