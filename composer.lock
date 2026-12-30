@@ -7864,16 +7864,16 @@
         },
         {
             "name": "symfony/http-client",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/http-client.git",
-                "reference": "40b38db8b7c00019b9eea10dfa1bb6633a591231"
+                "reference": "dd80bc4588b7b36cb5ff05e65d55d8bd028ee7d2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/http-client/zipball/40b38db8b7c00019b9eea10dfa1bb6633a591231",
-                "reference": "40b38db8b7c00019b9eea10dfa1bb6633a591231",
+                "url": "https://api.github.com/repos/symfony/http-client/zipball/dd80bc4588b7b36cb5ff05e65d55d8bd028ee7d2",
+                "reference": "dd80bc4588b7b36cb5ff05e65d55d8bd028ee7d2",
                 "shasum": ""
             },
             "require": {
@@ -7943,7 +7943,7 @@
                 "http"
             ],
             "support": {
-                "source": "https://github.com/symfony/http-client/tree/v7.4.27"
+                "source": "https://github.com/symfony/http-client/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -7963,8 +7963,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-16T07:05:10+00:00",
-            "published-time": "2026-12-16T08:30:00+00:00"
+            "time": "2026-12-29T22:44:23+00:00",
+            "published-time": "2026-12-30T10:56:58+00:00"
         },
         {
             "name": "symfony/http-client-contracts",
@@ -8838,16 +8838,16 @@
         },
         {
             "name": "symfony/postmark-mailer",
-            "version": "v7.4.24",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/postmark-mailer.git",
-                "reference": "f5d3a95f062bcdb9941a4a56df705bef479a1246"
+                "reference": "6427a30e1d98ed8bf6f413148e9fc60f39b9e38d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/postmark-mailer/zipball/f5d3a95f062bcdb9941a4a56df705bef479a1246",
-                "reference": "f5d3a95f062bcdb9941a4a56df705bef479a1246",
+                "url": "https://api.github.com/repos/symfony/postmark-mailer/zipball/6427a30e1d98ed8bf6f413148e9fc60f39b9e38d",
+                "reference": "6427a30e1d98ed8bf6f413148e9fc60f39b9e38d",
                 "shasum": ""
             },
             "require": {
@@ -8888,7 +8888,7 @@
             "description": "Symfony Postmark Mailer Bridge",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/postmark-mailer/tree/v7.4.24"
+                "source": "https://github.com/symfony/postmark-mailer/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -8908,8 +8908,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-10T08:15:43+00:00",
-            "published-time": "2026-11-25T09:25:49+00:00"
+            "time": "2026-12-28T12:50:48+00:00",
+            "published-time": "2026-12-30T11:00:06+00:00"
         },
         {
             "name": "symfony/process",
